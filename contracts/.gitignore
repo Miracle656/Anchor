@@ -1,0 +1,5 @@
+node_modules
+.cache
+.requirements
+deployments/default.devnet-plan.yaml
+*.tsbuildinfo

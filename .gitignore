@@ -1,0 +1,31 @@
+# dependencies
+**/node_modules
+**/.pnpm-store
+
+# build outputs
+**/.next
+**/dist
+**/out
+**/.cache
+**/.requirements
+
+# env
+**/.env
+**/.env.*.local
+**/.env.local
+
+# TS
+**/*.tsbuildinfo
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+
+# Clarinet deployment plans (generated)
+contracts/deployments/default.devnet-plan.yaml
+
+# logs
+*.log
+npm-debug.log*

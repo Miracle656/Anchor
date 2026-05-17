@@ -1,0 +1,15 @@
+{
+  "name": "anchor-contracts",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@hirosystems/clarinet-sdk": "^3.8.1",
+    "@stacks/transactions": "^7.3.1",
+    "typescript": "^5.3.3",
+    "vitest": "^4.0.18"
+  }
+}

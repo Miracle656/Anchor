@@ -1,0 +1,53 @@
+---
+id: 0
+name: "Simulated deployment, used as a default for `clarinet console`, `clarinet test` and `clarinet check`"
+network: simnet
+genesis:
+  wallets:
+    - name: deployer
+      address: ST1JAHE8GEHB0MCBGR8J6W0AA7TJEE1XKFSD2Q80H
+      balance: "100000000000000"
+      sbtc-balance: "1000000000"
+    - name: wallet_1
+      address: ST1SJ3DTE5DN7X54YDH5D64R3BCB6A2AG2ZQ8YPD5
+      balance: "10000000000000"
+      sbtc-balance: "1000000000"
+    - name: wallet_2
+      address: ST2CY5V39NHDPWSXMW9QDT3HC3GD6Q6XX4CFRK9AG
+      balance: "10000000000000"
+      sbtc-balance: "1000000000"
+  contracts:
+    - genesis
+    - lockup
+    - bns
+    - cost-voting
+    - costs
+    - pox
+    - costs-2
+    - pox-2
+    - costs-3
+    - pox-3
+    - pox-4
+    - signers
+    - signers-voting
+    - costs-4
+plan:
+  batches:
+    - id: 0
+      transactions:
+        - emulated-contract-publish:
+            contract-name: mock-sbtc
+            emulated-sender: ST1JAHE8GEHB0MCBGR8J6W0AA7TJEE1XKFSD2Q80H
+            path: contracts/mock-sbtc.clar
+            clarity-version: 3
+        - emulated-contract-publish:
+            contract-name: sip-010-trait
+            emulated-sender: ST1JAHE8GEHB0MCBGR8J6W0AA7TJEE1XKFSD2Q80H
+            path: contracts/sip-010-trait.clar
+            clarity-version: 3
+        - emulated-contract-publish:
+            contract-name: vault
+            emulated-sender: ST1JAHE8GEHB0MCBGR8J6W0AA7TJEE1XKFSD2Q80H
+            path: contracts/vault.clar
+            clarity-version: 3
+      epoch: "3.0"
